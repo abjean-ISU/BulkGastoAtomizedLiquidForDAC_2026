@@ -157,10 +157,10 @@ ax.spines['right'].set_visible(False)
 # Legend
 il_patch  = mpatches.Patch(facecolor=IL_COLOR, hatch='',
                             edgecolor='#444444', linewidth=0.8,
-                            label=f'IL ([bmim][DCA]) — baseline {il_base:.1f} kg CO₂-eq/kg CO₂')
+                            label=f'IL ([bmim][DCA]) — baseline {il_base*1000:,.0f} kg CO₂-eq/t CO₂')
 wat_patch = mpatches.Patch(facecolor=WATER_COLOR, hatch='',
                             edgecolor='#444444', linewidth=0.8,
-                            label=f'Water — baseline {wat_base:.1f} kg CO₂-eq/kg CO₂')
+                            label=f'Water — baseline {wat_base*1000:,.0f} kg CO₂-eq/t CO₂')
 inc_patch = mpatches.Patch(facecolor='grey', hatch='//',
                             edgecolor='#444444', linewidth=0.8,
                             alpha=0.7, label='Increases GWP (hatched)')

@@ -44,8 +44,8 @@ water_scaled = []
 x_labels     = []
 
 for _, row in df.iterrows():
-    il_raw    = float(row['IL'])
-    water_raw = float(row['Water'])
+    il_raw    = float(row['IL'])*1000 #per tonne CO2
+    water_raw = float(row['Water'])*1000 #per tonne CO2
 
     # Auto-calculate multiplicity from max of IL and water
     max_val = max(abs(il_raw), abs(water_raw))
