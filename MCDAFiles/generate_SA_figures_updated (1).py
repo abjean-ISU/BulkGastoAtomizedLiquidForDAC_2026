@@ -124,10 +124,10 @@ SA_DEFS = [
         'x_label': 'Purification Temperature (°C)',
         'discrete': False,
         'sheet1_scenarios_water': [
-            '-30CPurification','Baseline','-90CPurification'
+            '-30CPurification','-40CPurification','Baseline'
         ],
-        'x_tick_labels': ['-30','-60\n(BL)','-90'],
-        'baseline_idx': 1,
+        'x_tick_labels': ['-30','-40','-50\n(BL)'],
+        'baseline_idx': 2,
         'sheet2_water_start': 23,
         'sheet2_water_end':   26,
         'sheet2_il_start':    49,
@@ -140,7 +140,7 @@ RAW_METRICS = [
     ('Capture Efficiency (%)',       'Capture Efficiency (%)'),
     ('CO2Product (kg/h)',             'Capture Rate (kg/hr)'),
     ('CO2ProductPurity (wt%)',        'Product Purity (wt%)'),
-    ('Net Electricity (MWh/kg CO2)', 'Net Electricity (MWh/kg CO\u2082)'),
+    ('Net Electricity (MWh/t CO2)', 'Net Electricity (MWh/t CO\u2082)'),
     ('Sorbent Makeup (kg/hr)',        'Sorbent Makeup (kg/hr)'),
 ]
 
@@ -162,6 +162,7 @@ SPIDER_SCORE_COLS = [2, 4, 6, 8, 10]
 # ============================================================
 print(f'Reading {XLSX_PATH} ...')
 df1_raw = pd.read_excel(XLSX_PATH, sheet_name='Sheet1', header=0)
+df1_raw['Net Electricity (MWh/t CO2)'] = df1_raw['Net Electricity (MWh/kg CO2)']*1000 #report per tonne CO2
 df2_raw = pd.read_excel(XLSX_PATH, sheet_name='Sheet2', header=None)
 
 df1_water = df1_raw[df1_raw['Sorbent'] == 'Water'].copy().reset_index(drop=True)
@@ -368,22 +369,24 @@ def make_tornado():
     # Build y-axis labels: "Parameter Name\n(low, Baseline, high)"
     sa_labels = []
     for sa in SA_DEFS:
-        ticks  = sa['x_tick_labels']
+        ticks  = [_clean_tick(t) for t in sa['x_tick_labels']]
         bl_idx = sa['baseline_idx']
-        low    = _clean_tick(ticks[0])
-        base   = _clean_tick(ticks[bl_idx])
-        high   = _clean_tick(ticks[-1])
-        sa_labels.append(f"{sa['title']}\n({low}, $\\mathbf{{{base}}}$, {high})")
+        # baseline at an end (e.g. purification): list the other setpoints, then the bold baseline
+        if bl_idx in (0, len(ticks) - 1):
+            others = [t for j, t in enumerate(ticks) if j != bl_idx]
+            sa_labels.append(f"{sa['title']}\n({', '.join(others)}, $\\mathbf{{{ticks[bl_idx]}}}$)")
+        else:
+            sa_labels.append(f"{sa['title']}\n({ticks[0]}, $\\mathbf{{{ticks[bl_idx]}}}$, {ticks[-1]})")
     sa_scenarios = [
         ['3atmAbsorption','6atmAbsorption','Baseline','15atmAbsorption','20atmAbsorption'],
         ['0.005mpsVelocity','0.01mpsVelocity','0.025mpsVelocity','Baseline','0.1mpsVelocity','0.2mpsVelocity'],
         ['21CTemp','Baseline','30CTemp'],
         ['0.05atmDesorption','Baseline','0.2atmDesorption'],
-        ['-30CPurification','Baseline','-90CPurification'],
+        ['-30CPurification','-40CPurification','Baseline'],
     ]
 
     metrics = [
-        ('Net Electricity (MWh/kg CO2)', 'Specific Energy\n(MWh/kg CO\u2082)'),
+        ('Net Electricity (MWh/t CO2)', 'Specific Energy\n(MWh/t CO\u2082)'),
         ('Capture Efficiency (%)',        'Capture Efficiency (%)'),
     ]
 
