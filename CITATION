@@ -9,8 +9,8 @@ authors:
    given-names: "Robert"
    orcid: "https://orcid.org/0000-0003-0847-9557"
 title: "Dataset and Code Files for Paper: Techno-economic and life cycle assessment of a bulk gas-to-atomized liquid approach for physisorptive direct air capture: performance characterization and research pathways"
-DOI: 10.5281/zenodo.22754533
+DOI: 10.5281/zenodo.22754532
 version: 1.0.0
-date-released: 2026-09-14
+date-released: 2026-12-09
 url: "https://github.com/abjean-ISU/BulkGastoAtomizedLiquidForDAC_2026"
-abstract: "This repository contains the raw data and analysis scripts used to produce the results in the paper 'echno-economic and life cycle assessment of a bulk gas-to-atomized liquid approach for physisorptive direct air capture: performance characterization and research pathways' (Energy and Environmental Science, 2026)."
+abstract: "This repository contains the raw data and analysis scripts used to produce the results in the paper techno-economic and life cycle assessment of a bulk gas-to-atomized liquid approach for physisorptive direct air capture: performance characterization and research pathways' (Energy Advances, 2026)."
