@@ -13,11 +13,11 @@
  ASPEN TECHNOLOGY, INC.                 U.S.A. 888/996-7100
  781/221-6400                           EUROPE (44) 1189-226555
 
- PLATFORM: WIN-X64                                       NOVEMBER 17, 2026   
- VERSION: 41.0   Build 609                               TUESDAY     
- INSTALLATION:                                           3:36:13 P.M.        
+ PLATFORM: WIN-X64                                       DECEMBER 2, 2026    
+ VERSION: 41.0   Build 609                               WEDNESDAY   
+ INSTALLATION:                                           3:44:03 P.M.        
 
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE    I
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE    I
                                                                                 
 
 
@@ -76,7 +76,7 @@
                  BLOCK:  FLASH-3  MODEL: FLASH2.................... 29
                  BLOCK:  FLASH-4  MODEL: FLASH2.................... 30
                  BLOCK:  FLASH-5  MODEL: FLASH2.................... 31
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE   II
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE   II
                                                                                 
                                TABLE OF CONTENTS                                
 
@@ -123,11 +123,11 @@
                  UTILITY USAGE:  AIR       (GENERAL)............... 66
                  UTILITY USAGE:  COOLH2O   (WATER)................. 67
                  UTILITY USAGE:  ELEC      (ELECTRICITY)........... 68
-                 UTILITY USAGE:  R1150     (REFRIGERANT)........... 70
-                 UTILITY USAGE:  R134A     (REFRIGERANT)........... 71
-                 UTILITY USAGE:  R23       (REFRIGERANT)........... 72
+                 UTILITY USAGE:  R1150A    (REFRIGERANT)........... 70
+                 UTILITY USAGE:  R1150B    (REFRIGERANT)........... 71
+                 UTILITY USAGE:  R134A     (REFRIGERANT)........... 72
                  UTILITY USAGE:  R290      (REFRIGERANT)........... 73
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE  III
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE  III
                                                                                 
                                TABLE OF CONTENTS                                
 
@@ -135,7 +135,7 @@
             PROBLEM STATUS SECTION................................. 74
                  BLOCK STATUS...................................... 74
                                                                                 
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 1       
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 1       
                                                                                 
                               RUN CONTROL SECTION                               
 
@@ -146,9 +146,9 @@
 
  TYPE OF RUN: NEW 
 
- INPUT FILE NAME: _0732ykx.inm
+ INPUT FILE NAME: _0628ttn.inm
 
- OUTPUT PROBLEM DATA FILE NAME: _0732ykx 
+ OUTPUT PROBLEM DATA FILE NAME: _0628ttn 
  LOCATED IN:                    
 
 
@@ -161,7 +161,7 @@
  LOCATED IN: C:\Program Files\AspenTech\Aspen Plus V15.0\Engine\\xeq
 
  SIMULATION REQUESTED FOR ENTIRE FLOWSHEET
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 2       
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 2       
                                                                                 
                                FLOWSHEET SECTION                                
 
@@ -221,7 +221,7 @@
    HX-9         S30                            S31                         
    COMP-8       S31                            S32                         
    HX-10        S32                            S33                         
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 3       
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 3       
                                                                                 
                                FLOWSHEET SECTION                                
 
@@ -279,7 +279,7 @@
 
    FORTRAN STATEMENTS:
          FMAKEUP = 611.39 - FRECYCLE   
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 4       
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 4       
                                                                                 
                                FLOWSHEET SECTION                                
 
@@ -334,7 +334,7 @@
           2      0.1000E+05    4 LEANSORB  MOLE-FLO         MIXED    CO2                       
           3       718.3        4 LEANSORB  MOLE-FLO         MIXED    CO2                       
           4     -0.9590        2 LEANSORB  MOLE-FLO         MIXED    N2                        
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 5       
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 5       
                                                                                 
                                FLOWSHEET SECTION                                
 
@@ -342,13 +342,13 @@
  ----------------------
 
  SEQUENCE USED WAS:
-    AIR R23 R134A COOLH2O ELEC COMP-1 HX-1 COMP-2 HX-2 COMP-3 *HX-3        
+    AIR R1150A R134A COOLH2O ELEC COMP-1 HX-1 COMP-2 HX-2 COMP-3 *HX-3     
     $OLVER01 ABSORB B4 FLASH-2 B6 FLASH-3 B8 FLASH-4 V-1 FLASH-5 DESORB S-1
     |  P-2 C-1 M-1 *HX-5 P-1                                               
     (RETURN $OLVER01)                                                      
     *B5 B7 COMP-5 COMP-6 HX-8 COMP-7 HX-9 COMP-8 HX-10 COMP-9 HX-11 COMP-10
     HX-12 FLASH-6 COMP-11 HX-14 FLASH-7 HX-15 V-2 *P-4 *HX-13 M-2 P-PROD   
-    P-3 B1 R290 R1150                                                      
+    P-3 B1 R290 R1150B                                                     
 
  OVERALL FLOWSHEET BALANCE               
  -------------------------
@@ -368,7 +368,7 @@
     TOTAL BALANCE
        MOLE(KMOL/HR )            5929.53         5929.53       -0.530529E-09
        MASS(KG/HR   )            180565.         180565.       -0.516197E-09
-       ENTHALPY(CAL/SEC )        849529.         750817.        0.116196    
+       ENTHALPY(CAL/SEC )        849529.         750949.        0.116040    
 
                       ***  CO2 EQUIVALENT SUMMARY ***
     FEED STREAMS CO2E             103.439      KG/HR           
@@ -376,7 +376,7 @@
     NET STREAMS CO2E PRODUCTION -0.463506E-05  KG/HR           
     UTILITIES CO2E PRODUCTION     4962.64      KG/HR           
     TOTAL CO2E PRODUCTION         4962.64      KG/HR           
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 6       
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 6       
                                                                                 
                                 ADA/PCS SECTION                                 
 
@@ -387,7 +387,7 @@
  COMPONENT    NBP         API         SG       MW        TC         PC      
               C                                          C          BAR     
  SORBENT      509.8500     1.3638     1.0650   205.2600   710.7060    13.0130
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 7       
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 7       
                                                                                 
                           PHYSICAL PROPERTIES SECTION                           
 
@@ -407,7 +407,7 @@
 
   LISTID         SUPERCRITICAL COMPONENT LIST
    HC-1           N2 O2 CO2   
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 8       
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 8       
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -452,7 +452,7 @@
    SPECIFIED PRESSURE    BAR                                10.1325     
    MAXIMUM NO. ITERATIONS                                   30
    CONVERGENCE TOLERANCE                                     0.000100000
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 9       
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 9       
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -504,7 +504,7 @@
                           ***  RESULTS  ***
 
     VALVE PRESSURE DROP       BAR                           9.11925    
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 10      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 10      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -549,7 +549,7 @@
    OUTLET STREAM:         VENT-2  
    PROPERTY OPTION SET:   COSMOSAC  / IDEAL GAS                                 
    HENRY-COMPS ID:        HC-1    
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 11      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 11      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -598,7 +598,7 @@
 
     VALVE OUTLET PRESSURE     BAR                           3.03975    
     VALVE FLOW COEF CALC.                                 NO  
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 12      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 12      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -647,7 +647,7 @@
                           ***  RESULTS  ***
 
     VALVE PRESSURE DROP       BAR                           2.02650    
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 13      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 13      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -692,7 +692,7 @@
    OUTLET STREAM:         S1      
    PROPERTY OPTION SET:   COSMOSAC  / IDEAL GAS                                 
    HENRY-COMPS ID:        HC-1    
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 14      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 14      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -741,7 +741,7 @@
     AV. ISENT. TEMP EXPONENT                                 1.39614    
     AV. ACTUAL VOL. EXPONENT                                 1.56479    
     AV. ACTUAL TEMP EXPONENT                                 1.56479    
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 15      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 15      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -780,7 +780,7 @@
     OUTLET PRESSURE  BAR                                    35.4637     
     ISENTROPIC EFFICIENCY                                    0.75000    
     MECHANICAL EFFICIENCY                                    0.95000    
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 16      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 16      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -835,7 +835,7 @@
     NET STREAMS CO2E PRODUCTION   0.00000      KG/HR           
     UTILITIES CO2E PRODUCTION    0.139535      KG/HR           
     TOTAL CO2E PRODUCTION        0.139535      KG/HR           
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 17      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 17      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -884,7 +884,7 @@
    OUTLET STREAM:         S3      
    PROPERTY OPTION SET:   COSMOSAC  / IDEAL GAS                                 
    HENRY-COMPS ID:        HC-1    
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 18      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 18      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -933,7 +933,7 @@
     AV. ISENT. TEMP EXPONENT                                 1.39745    
     AV. ACTUAL VOL. EXPONENT                                 1.58150    
     AV. ACTUAL TEMP EXPONENT                                 1.58150    
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 19      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 19      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -973,7 +973,7 @@
     OUTLET PRESSURE  BAR                                    10.1325     
     ISENTROPIC EFFICIENCY                                    0.75000    
     MECHANICAL EFFICIENCY                                    0.95000    
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 20      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 20      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -1022,7 +1022,7 @@
        MOLE(KMOL/HR )            3.94083         3.94083         0.00000    
        MASS(KG/HR   )            118.824         118.824         0.00000    
        ENTHALPY(CAL/SEC )       -1880.94         2712.23        -1.69350    
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 21      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 21      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -1071,7 +1071,7 @@
   RATE OF CONSUMPTION                      34.9014  KW              
   COST                                      1.1866  $/HR            
   CO2 EQUIVALENT EMISSIONS                  6.3187  KG/HR           
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 22      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 22      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -1104,7 +1104,7 @@
     OUTLET PRESSURE  BAR                                     1.01325    
     ISENTROPIC EFFICIENCY                                    0.45000    
     MECHANICAL EFFICIENCY                                    0.95000    
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 23      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 23      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -1160,7 +1160,7 @@
     NET STREAMS CO2E PRODUCTION   0.00000      KG/HR           
     UTILITIES CO2E PRODUCTION    0.423819      KG/HR           
     TOTAL CO2E PRODUCTION        0.423819      KG/HR           
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 24      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 24      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -1209,7 +1209,7 @@
    OUTLET STREAM:         S32     
    PROPERTY OPTION SET:   COSMOSAC  / IDEAL GAS                                 
    HENRY-COMPS ID:        HC-1    
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 25      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 25      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -1258,7 +1258,7 @@
     AV. ISENT. TEMP EXPONENT                                 1.30833    
     AV. ACTUAL VOL. EXPONENT                                 1.43750    
     AV. ACTUAL TEMP EXPONENT                                 1.43750    
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 26      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 26      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -1283,7 +1283,7 @@
     TOTAL BALANCE
        MOLE(KMOL/HR )            1.12065         1.12065         0.00000    
        MASS(KG/HR   )            43.8604         43.8604         0.00000    
-       ENTHALPY(CAL/SEC )       -18990.6        -18885.2       -0.554988E-02
+       ENTHALPY(CAL/SEC )       -18990.6        -18857.1       -0.702985E-02
 
                       ***  CO2 EQUIVALENT SUMMARY ***
     FEED STREAMS CO2E             32.0124      KG/HR           
@@ -1296,9 +1296,9 @@
 
    ISENTROPIC CENTRIFUGAL COMPRESSOR
     OUTLET PRESSURE  BAR                                    10.1325     
-    ISENTROPIC EFFICIENCY                                    0.95000    
-    MECHANICAL EFFICIENCY                                    0.75000    
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 27      
+    ISENTROPIC EFFICIENCY                                    0.75000    
+    MECHANICAL EFFICIENCY                                    0.95000    
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 27      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -1306,26 +1306,26 @@
 
                            ***  RESULTS  ***
 
-    INDICATED  HORSEPOWER REQUIREMENT  KW                    0.44127    
+    INDICATED  HORSEPOWER REQUIREMENT  KW                    0.55894    
     BRAKE      HORSEPOWER REQUIREMENT  KW                    0.58836    
     NET WORK REQUIRED                  KW                    0.58836    
-    POWER LOSSES                       KW                    0.14709    
+    POWER LOSSES                       KW                    0.029418   
     ISENTROPIC HORSEPOWER REQUIREMENT  KW                    0.41921    
-    CALCULATED OUTLET TEMP  C                               65.3787     
+    CALCULATED OUTLET TEMP  C                               75.9057     
     ISENTROPIC TEMPERATURE  C                               63.3945     
-    EFFICIENCY (POLYTR/ISENTR) USED                          0.95000    
+    EFFICIENCY (POLYTR/ISENTR) USED                          0.75000    
     OUTLET VAPOR FRACTION                                    1.00000    
     HEAD DEVELOPED,       M-KGF/KG                       3,508.64       
-    MECHANICAL EFFICIENCY USED                               0.75000    
+    MECHANICAL EFFICIENCY USED                               0.95000    
     INLET HEAT CAPACITY RATIO                                1.31871    
     INLET VOLUMETRIC FLOW RATE , L/MIN                      76.1577     
-    OUTLET VOLUMETRIC FLOW RATE, L/MIN                      51.8831     
+    OUTLET VOLUMETRIC FLOW RATE, L/MIN                      53.4964     
     INLET  COMPRESSIBILITY FACTOR                            1.00000    
     OUTLET COMPRESSIBILITY FACTOR                            1.00000    
     AV. ISENT. VOL. EXPONENT                                 1.31084    
     AV. ISENT. TEMP EXPONENT                                 1.31084    
-    AV. ACTUAL VOL. EXPONENT                                 1.33092    
-    AV. ACTUAL TEMP EXPONENT                                 1.33092    
+    AV. ACTUAL VOL. EXPONENT                                 1.44632    
+    AV. ACTUAL TEMP EXPONENT                                 1.44632    
 
                        ***  ASSOCIATED  UTILITIES  ***
 
@@ -1351,7 +1351,7 @@
        MOLE(KMOL/HR )            10724.2         10724.2         0.00000    
        MASS(KG/HR   )           0.220105E+07    0.220105E+07     0.00000    
        ENTHALPY(CAL/SEC )       0.169567E+09    0.170782E+09   -0.711708E-02
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 28      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 28      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -1403,7 +1403,7 @@
 
                       ***  MASS AND ENERGY BALANCE  ***
                                     IN              OUT        RELATIVE DIFF.
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 29      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 29      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -1452,7 +1452,7 @@
 
                       ***  MASS AND ENERGY BALANCE  ***
                                     IN              OUT        RELATIVE DIFF.
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 30      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 30      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -1501,7 +1501,7 @@
 
                       ***  MASS AND ENERGY BALANCE  ***
                                     IN              OUT        RELATIVE DIFF.
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 31      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 31      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -1550,7 +1550,7 @@
 
                       ***  MASS AND ENERGY BALANCE  ***
                                     IN              OUT        RELATIVE DIFF.
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 32      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 32      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -1598,7 +1598,7 @@
 
                       ***  MASS AND ENERGY BALANCE  ***
                                     IN              OUT        RELATIVE DIFF.
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 33      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 33      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -1645,15 +1645,15 @@
 
                       ***  MASS AND ENERGY BALANCE  ***
                                     IN              OUT        RELATIVE DIFF.
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 34      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 34      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
  BLOCK:  FLASH-7  MODEL: FLASH2 (CONTINUED)          
     TOTAL BALANCE
-       MOLE(KMOL/HR )            1.12065         1.12065        0.198139E-15
-       MASS(KG/HR   )            43.8604         43.8604        0.162001E-15
-       ENTHALPY(CAL/SEC )       -20124.8        -20124.8       -0.898214E-08
+       MOLE(KMOL/HR )            1.12065         1.12065       -0.198139E-15
+       MASS(KG/HR   )            43.8604         43.8604       -0.162001E-15
+       ENTHALPY(CAL/SEC )       -19995.4        -19995.4        0.713685E-08
 
                       ***  CO2 EQUIVALENT SUMMARY ***
     FEED STREAMS CO2E             32.0124      KG/HR           
@@ -1670,18 +1670,18 @@
    CONVERGENCE TOLERANCE                                     0.000100000
 
                            ***  RESULTS  ***
-   OUTLET TEMPERATURE    C                                   -60.000    
+   OUTLET TEMPERATURE    C                                   -50.000    
    OUTLET PRESSURE       BAR                                  60.795    
-   VAPOR FRACTION                                            0.32280    
+   VAPOR FRACTION                                            0.35528    
 
 
 
    V-L PHASE EQUILIBRIUM : 
 
       COMP              F(I)           X(I)           Y(I)           K(I)      
-      N2               0.16475        0.38259E-01    0.43013         11.243    
-      O2               0.18617        0.60709E-01    0.44936         7.4019    
-      CO2              0.64908        0.90103        0.12051        0.13374    
+      N2               0.16475        0.36161E-01    0.39811         11.009    
+      O2               0.18617        0.56724E-01    0.42106         7.4230    
+      CO2              0.64908        0.90711        0.18083        0.19934    
 
  BLOCK:  HX-1     MODEL: HEATER          
  ------------------------------
@@ -1692,7 +1692,7 @@
 
                       ***  MASS AND ENERGY BALANCE  ***
                                     IN              OUT        RELATIVE DIFF.
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 35      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 35      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -1754,7 +1754,7 @@
     NET STREAMS CO2E PRODUCTION   0.00000      KG/HR           
     UTILITIES CO2E PRODUCTION     0.00000      KG/HR           
     TOTAL CO2E PRODUCTION         0.00000      KG/HR           
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 36      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 36      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -1797,7 +1797,7 @@
     TOTAL BALANCE
        MOLE(KMOL/HR )            1.12065         1.12065         0.00000    
        MASS(KG/HR   )            43.8604         43.8604         0.00000    
-       ENTHALPY(CAL/SEC )       -18885.2        -18990.6        0.554988E-02
+       ENTHALPY(CAL/SEC )       -18857.1        -18990.6        0.702985E-02
 
                       ***  CO2 EQUIVALENT SUMMARY ***
     FEED STREAMS CO2E             32.0124      KG/HR           
@@ -1814,7 +1814,7 @@
    CONVERGENCE TOLERANCE                                          0.000100000
 
 
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 37      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 37      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -1823,7 +1823,7 @@
                            ***  RESULTS  ***
    OUTLET TEMPERATURE    C                                    25.000    
    OUTLET PRESSURE       BAR                                  10.133    
-   HEAT DUTY             CAL/SEC                             -105.40    
+   HEAT DUTY             CAL/SEC                             -133.50    
 
 
 
@@ -1833,8 +1833,8 @@
                        ***  ASSOCIATED  UTILITIES  ***
 
   UTILITY ID FOR WATER                     COOLH2O
-  RATE OF CONSUMPTION                      76.0967  KG/HR           
-  COST                                   1.1415-02  $/HR            
+  RATE OF CONSUMPTION                      96.3891  KG/HR           
+  COST                                   1.4458-02  $/HR            
 
  BLOCK:  HX-12    MODEL: HEATER          
  ------------------------------
@@ -1873,7 +1873,7 @@
    PRESSURE-DROP CORRELATION PARAMETER                        0.0000    
 
 
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 38      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 38      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -1917,7 +1917,7 @@
 
                        ***  ASSOCIATED  UTILITIES  ***
 
-  UTILITY ID FOR REFRIGERANT                   R23
+  UTILITY ID FOR REFRIGERANT                R1150A
   RATE OF CONSUMPTION                       0.0     KG/HR           
   COST                                      0.0     $/HR            
 
@@ -1932,8 +1932,8 @@
     TOTAL BALANCE
        MOLE(KMOL/HR )            1.12065         1.12065         0.00000    
        MASS(KG/HR   )            43.8604         43.8604         0.00000    
-       ENTHALPY(CAL/SEC )       -19089.6        -20124.8        0.514357E-01
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 39      
+       ENTHALPY(CAL/SEC )       -19089.6        -19995.4        0.452971E-01
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 39      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -1948,7 +1948,7 @@
 
                           ***  INPUT DATA  ***
    TWO    PHASE  TP  FLASH
-   SPECIFIED TEMPERATURE                C                       -60.0000     
+   SPECIFIED TEMPERATURE                C                       -50.0000     
    SPECIFIED PRESSURE                   BAR                      60.7950     
    MAXIMUM NO. ITERATIONS                                        30
    CONVERGENCE TOLERANCE                                          0.000100000
@@ -1956,25 +1956,25 @@
 
 
                            ***  RESULTS  ***
-   OUTLET TEMPERATURE    C                                   -60.000    
+   OUTLET TEMPERATURE    C                                   -50.000    
    OUTLET PRESSURE       BAR                                  60.795    
-   HEAT DUTY             CAL/SEC                             -1035.1    
-   OUTLET VAPOR FRACTION                                     0.32280    
+   HEAT DUTY             CAL/SEC                             -905.73    
+   OUTLET VAPOR FRACTION                                     0.35528    
 
 
 
    V-L PHASE EQUILIBRIUM : 
 
       COMP              F(I)           X(I)           Y(I)           K(I)      
-      N2               0.16475        0.38259E-01    0.43013         11.242    
-      O2               0.18617        0.60709E-01    0.44936         7.4018    
-      CO2              0.64908        0.90103        0.12051        0.13375    
+      N2               0.16475        0.36161E-01    0.39811         11.009    
+      O2               0.18617        0.56724E-01    0.42106         7.4230    
+      CO2              0.64908        0.90711        0.18083        0.19934    
 
                        ***  ASSOCIATED  UTILITIES  ***
 
-  UTILITY ID FOR REFRIGERANT                   R23
-  RATE OF CONSUMPTION                      69.4620  KG/HR           
-  COST                                      0.5944  $/HR            
+  UTILITY ID FOR REFRIGERANT                R1150A
+  RATE OF CONSUMPTION                      34.7221  KG/HR           
+  COST                                      0.9351  $/HR            
 
  BLOCK:  HX-15    MODEL: HEATER          
  ------------------------------
@@ -1985,19 +1985,19 @@
 
                       ***  MASS AND ENERGY BALANCE  ***
                                     IN              OUT        RELATIVE DIFF.
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 40      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 40      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
  BLOCK:  HX-15    MODEL: HEATER (CONTINUED)          
     TOTAL BALANCE
-       MOLE(KMOL/HR )           0.361747        0.361747         0.00000    
-       MASS(KG/HR   )            11.4790         11.4790       -0.154749E-15
-       ENTHALPY(CAL/SEC )       -1231.41        -1141.06       -0.733740E-01
+       MOLE(KMOL/HR )           0.398146        0.398146         0.00000    
+       MASS(KG/HR   )            12.9733         12.9733         0.00000    
+       ENTHALPY(CAL/SEC )       -1976.60        -1882.90       -0.474050E-01
 
                       ***  CO2 EQUIVALENT SUMMARY ***
-    FEED STREAMS CO2E             1.91859      KG/HR           
-    PRODUCT STREAMS CO2E          1.91859      KG/HR           
+    FEED STREAMS CO2E             3.16854      KG/HR           
+    PRODUCT STREAMS CO2E          3.16854      KG/HR           
     NET STREAMS CO2E PRODUCTION   0.00000      KG/HR           
     UTILITIES CO2E PRODUCTION     0.00000      KG/HR           
     TOTAL CO2E PRODUCTION         0.00000      KG/HR           
@@ -2014,7 +2014,7 @@
                            ***  RESULTS  ***
    OUTLET TEMPERATURE    C                                    21.000    
    OUTLET PRESSURE       BAR                                  60.000    
-   HEAT DUTY             CAL/SEC                              90.354    
+   HEAT DUTY             CAL/SEC                              93.701    
 
 
 
@@ -2024,7 +2024,7 @@
                        ***  ASSOCIATED  UTILITIES  ***
 
   UTILITY ID FOR GENERAL                       AIR
-  RATE OF CONSUMPTION                     136.1853  KG/HR           
+  RATE OF CONSUMPTION                     141.2305  KG/HR           
   COST                                      0.0     $/HR            
 
  BLOCK:  HX-2     MODEL: HEATER          
@@ -2047,7 +2047,7 @@
     NET STREAMS CO2E PRODUCTION   0.00000      KG/HR           
     UTILITIES CO2E PRODUCTION     0.00000      KG/HR           
     TOTAL CO2E PRODUCTION         0.00000      KG/HR           
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 41      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 41      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -2106,7 +2106,7 @@
     NET STREAMS CO2E PRODUCTION   0.00000      KG/HR           
     UTILITIES CO2E PRODUCTION     0.00000      KG/HR           
     TOTAL CO2E PRODUCTION         0.00000      KG/HR           
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 42      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 42      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -2165,7 +2165,7 @@
     NET STREAMS CO2E PRODUCTION   0.00000      KG/HR           
     UTILITIES CO2E PRODUCTION     0.00000      KG/HR           
     TOTAL CO2E PRODUCTION         0.00000      KG/HR           
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 43      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 43      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -2216,7 +2216,7 @@
        MOLE(KMOL/HR )            1.12065         1.12065         0.00000    
        MASS(KG/HR   )            43.8604         43.8604         0.00000    
        ENTHALPY(CAL/SEC )       -17748.7        -18990.6        0.653982E-01
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 44      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 44      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -2274,7 +2274,7 @@
     NET STREAMS CO2E PRODUCTION   0.00000      KG/HR           
     UTILITIES CO2E PRODUCTION     0.00000      KG/HR           
     TOTAL CO2E PRODUCTION         0.00000      KG/HR           
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 45      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 45      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -2331,7 +2331,7 @@
    MAXIMUM NO. ITERATIONS                                   30
    CONVERGENCE TOLERANCE                                     0.000100000
    OUTLET PRESSURE:  MINIMUM OF INLET STREAM PRESSURES
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 46      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 46      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -2344,13 +2344,13 @@
                       ***  MASS AND ENERGY BALANCE  ***
                                     IN              OUT        RELATIVE DIFF.
     TOTAL BALANCE
-       MOLE(KMOL/HR )           0.758905        0.758905         0.00000    
-       MASS(KG/HR   )            32.3814         32.3814         0.00000    
-       ENTHALPY(CAL/SEC )       -18893.4        -18893.4         0.00000    
+       MOLE(KMOL/HR )           0.722506        0.722506         0.00000    
+       MASS(KG/HR   )            30.8871         30.8871         0.00000    
+       ENTHALPY(CAL/SEC )       -18018.8        -18018.8         0.00000    
 
                       ***  CO2 EQUIVALENT SUMMARY ***
-    FEED STREAMS CO2E             30.0938      KG/HR           
-    PRODUCT STREAMS CO2E          30.0938      KG/HR           
+    FEED STREAMS CO2E             28.8438      KG/HR           
+    PRODUCT STREAMS CO2E          28.8438      KG/HR           
     NET STREAMS CO2E PRODUCTION   0.00000      KG/HR           
     UTILITIES CO2E PRODUCTION     0.00000      KG/HR           
     TOTAL CO2E PRODUCTION         0.00000      KG/HR           
@@ -2374,7 +2374,7 @@
        MOLE(KMOL/HR )            10723.1         10723.1         0.00000    
        MASS(KG/HR   )           0.220101E+07    0.220101E+07     0.00000    
        ENTHALPY(CAL/SEC )       0.169572E+09    0.169770E+09   -0.116934E-02
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 47      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 47      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -2429,7 +2429,7 @@
        MOLE(KMOL/HR )            10669.5         10669.5         0.00000    
        MASS(KG/HR   )           0.219000E+07    0.219000E+07     0.00000    
        ENTHALPY(CAL/SEC )       0.169947E+09    0.169964E+09   -0.984808E-04
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 48      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 48      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -2484,7 +2484,7 @@
        MOLE(KMOL/HR )            53.6155         53.6155         0.00000    
        MASS(KG/HR   )            11005.0         11005.0         0.00000    
        ENTHALPY(CAL/SEC )        854007.         854091.       -0.984808E-04
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 49      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 49      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -2539,7 +2539,7 @@
      *                                                                     *
      ***********************************************************************
 
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 50      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 50      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -2571,16 +2571,16 @@
                       ***  MASS AND ENERGY BALANCE  ***
                                     IN              OUT        RELATIVE DIFF.
     TOTAL BALANCE
-       MOLE(KMOL/HR )           0.758905        0.758905         0.00000    
-       MASS(KG/HR   )            32.3814         32.3814         0.00000    
-       ENTHALPY(CAL/SEC )       -18893.4        -18882.6       -0.572234E-03
+       MOLE(KMOL/HR )           0.722506        0.722506         0.00000    
+       MASS(KG/HR   )            30.8871         30.8871         0.00000    
+       ENTHALPY(CAL/SEC )       -18018.8        -18008.0       -0.595219E-03
 
                       ***  CO2 EQUIVALENT SUMMARY ***
-    FEED STREAMS CO2E             30.0938      KG/HR           
-    PRODUCT STREAMS CO2E          30.0938      KG/HR           
+    FEED STREAMS CO2E             28.8438      KG/HR           
+    PRODUCT STREAMS CO2E          28.8438      KG/HR           
     NET STREAMS CO2E PRODUCTION   0.00000      KG/HR           
-    UTILITIES CO2E PRODUCTION    0.148730E-01  KG/HR           
-    TOTAL CO2E PRODUCTION        0.148730E-01  KG/HR           
+    UTILITIES CO2E PRODUCTION    0.147542E-01  KG/HR           
+    TOTAL CO2E PRODUCTION        0.147542E-01  KG/HR           
 
                           ***  INPUT DATA  ***
     OUTLET PRESSURE  BAR                                  101.325      
@@ -2592,29 +2592,29 @@
     NO FLASH PERFORMED
     MAXIMUM NUMBER OF ITERATIONS                            30
     TOLERANCE                                               0.000100000
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 51      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 51      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
  BLOCK:  P-PROD   MODEL: PUMP (CONTINUED)            
 
                            ***  RESULTS  ***
-    VOLUMETRIC FLOW RATE  L/MIN                             0.50258    
+    VOLUMETRIC FLOW RATE  L/MIN                             0.49856    
     PRESSURE CHANGE  BAR                                   40.5300     
     NPSH AVAILABLE   M-KGF/KG                               0.0        
-    FLUID POWER  KW                                         0.033949   
-    BRAKE POWER  KW                                         0.045265   
-    ELECTRICITY  KW                                         0.047648   
+    FLUID POWER  KW                                         0.033678   
+    BRAKE POWER  KW                                         0.044904   
+    ELECTRICITY  KW                                         0.047267   
     PUMP EFFICIENCY USED                                    0.75000    
-    NET WORK REQUIRED  KW                                   0.047648   
-    HEAD DEVELOPED M-KGF/KG                               384.869      
+    NET WORK REQUIRED  KW                                   0.047267   
+    HEAD DEVELOPED M-KGF/KG                               400.267      
 
                        ***  ASSOCIATED  UTILITIES  ***
 
   UTILITY ID FOR ELECTRICITY                  ELEC
-  RATE OF CONSUMPTION                    8.2151-02  KW              
-  COST                                   2.7931-03  $/HR            
-  CO2 EQUIVALENT EMISSIONS               1.4873-02  KG/HR           
+  RATE OF CONSUMPTION                    8.1495-02  KW              
+  COST                                   2.7708-03  $/HR            
+  CO2 EQUIVALENT EMISSIONS               1.4754-02  KG/HR           
 
  BLOCK:  S-1      MODEL: FSPLIT          
  ------------------------------
@@ -2645,7 +2645,7 @@
 
   STREAM= S26            SPLIT=          0.0050000   KEY=  0    STREAM-ORDER=   1
           S27                            0.99500           0                    2
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 52      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 52      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -2690,7 +2690,7 @@
    OUTLET STREAM:         VENT-6  
    PROPERTY OPTION SET:   COSMOSAC  / IDEAL GAS                                 
    HENRY-COMPS ID:        HC-1    
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 53      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 53      
                                                                                 
                               U-O-S BLOCK SECTION                               
 
@@ -2699,13 +2699,13 @@
                       ***  MASS AND ENERGY BALANCE  ***
                                     IN              OUT        RELATIVE DIFF.
     TOTAL BALANCE
-       MOLE(KMOL/HR )           0.361747        0.361747         0.00000    
-       MASS(KG/HR   )            11.4790         11.4790         0.00000    
-       ENTHALPY(CAL/SEC )       -1141.06        -1141.06         0.00000    
+       MOLE(KMOL/HR )           0.398146        0.398146         0.00000    
+       MASS(KG/HR   )            12.9733         12.9733         0.00000    
+       ENTHALPY(CAL/SEC )       -1882.90        -1882.90         0.00000    
 
                       ***  CO2 EQUIVALENT SUMMARY ***
-    FEED STREAMS CO2E             1.91859      KG/HR           
-    PRODUCT STREAMS CO2E          1.91859      KG/HR           
+    FEED STREAMS CO2E             3.16854      KG/HR           
+    PRODUCT STREAMS CO2E          3.16854      KG/HR           
     NET STREAMS CO2E PRODUCTION   0.00000      KG/HR           
     UTILITIES CO2E PRODUCTION     0.00000      KG/HR           
     TOTAL CO2E PRODUCTION         0.00000      KG/HR           
@@ -2723,7 +2723,7 @@
                           ***  RESULTS  ***
 
     VALVE PRESSURE DROP       BAR                          58.9868     
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 54      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 54      
                                                                                 
                                  STREAM SECTION                                 
 
@@ -2737,9 +2737,9 @@
  SUBSTREAM: MIXED   
  PHASE:                  LIQUID     VAPOR      VAPOR      LIQUID     VAPOR  
  COMPONENTS: KMOL/HR         
-   N2                  2.9035-02     0.1846  4639.6203  1.6192-02  4625.7015
-   O2                  4.6073-02     0.2086  1233.9416  1.8296-02  1224.0700
-   CO2                    0.6838     0.7274     2.3504  6.3791-02     1.5277
+   N2                  2.6127-02     0.1846  4639.6203  1.6192-02  4625.7015
+   O2                  4.0984-02     0.2086  1233.9416  1.8296-02  1224.0700
+   CO2                    0.6554     0.7274     2.3504  6.3791-02     1.5277
    H2O                    0.0        0.0        0.0        0.0        0.0   
    SORBENT                0.0        0.0        0.0     1.0723+04     0.0   
    R23                    0.0        0.0        0.0        0.0        0.0   
@@ -2747,27 +2747,27 @@
    R134A                  0.0        0.0        0.0        0.0        0.0   
    R290                   0.0        0.0        0.0        0.0        0.0   
  TOTAL FLOW:         
-   KMOL/HR                0.7589     1.1207  5875.9123  1.0723+04  5851.2992
-   KG/HR                 32.3814    43.8604  1.6956+05  2.2010+06  1.6882+05
-   L/MIN                  0.4992  4569.4610  2.4361+06  3.4757+04  2.3539+05
+   KMOL/HR                0.7225     1.1207  5875.9123  1.0723+04  5851.2992
+   KG/HR                 30.8871    43.8604  1.6956+05  2.2010+06  1.6882+05
+   L/MIN                  0.4944  4569.4610  2.4361+06  3.4757+04  2.3539+05
  STATE VARIABLES:    
-   TEMP   C             -59.0147    25.0000    30.0000    25.0545    21.0000
+   TEMP   C             -48.7490    25.0000    30.0000    25.0545    21.0000
    PRES   BAR           101.3250     0.1013     1.0133     1.0133    10.1325
    VFRAC                  0.0        1.0000     1.0000     0.0        1.0000
    LFRAC                  1.0000     0.0        0.0        1.0000     0.0   
    SFRAC                  0.0        0.0        0.0        0.0        0.0   
  ENTHALPY:           
-   CAL/MOL            -8.9573+04 -6.1006+04    -2.7486  5.7348+04   -52.4098
-   CAL/GM             -2099.2660 -1558.7240 -9.5251-02   279.3925    -1.8165
-   CAL/SEC            -1.8883+04 -1.8991+04 -4486.3389  1.7082+08 -8.5185+04
+   CAL/MOL            -8.9728+04 -6.1006+04    -2.7486  5.7348+04   -52.4098
+   CAL/GM             -2098.8982 -1558.7240 -9.5251-02   279.3925    -1.8165
+   CAL/SEC            -1.8008+04 -1.8991+04 -4486.3389  1.7082+08 -8.5185+04
  ENTROPY:            
-   CAL/MOL-K            -24.8760     6.7883     1.1436   787.4049    -3.6433
-   CAL/GM-K              -0.5830     0.1734  3.9632-02     3.8362    -0.1263
+   CAL/MOL-K            -22.9513     6.7883     1.1436   787.4049    -3.6433
+   CAL/GM-K              -0.5369     0.1734  3.9632-02     3.8362    -0.1263
  DENSITY:            
-   MOL/CC              2.5336-02  4.0875-06  4.0201-05  5.1420-03  4.1431-04
-   GM/CC                  1.0810  1.5998-04  1.1601-03     1.0554  1.1953-02
- AVG MW                  42.6686    39.1383    28.8568   205.2585    28.8514
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 55      
+   MOL/CC              2.4356-02  4.0875-06  4.0201-05  5.1420-03  4.1431-04
+   GM/CC                  1.0412  1.5998-04  1.1601-03     1.0554  1.1953-02
+ AVG MW                  42.7500    39.1383    28.8568   205.2585    28.8514
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 55      
                                                                                 
                                  STREAM SECTION                                 
 
@@ -2813,7 +2813,7 @@
    MOL/CC              5.1540-03  5.1422-03  5.1420-03  4.1431-04  5.1495-03
    GM/CC                  1.0579     1.0555     1.0554  1.1956-02     1.0549
  AVG MW                 205.2585   205.2600   205.2585    28.8568   204.8575
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 56      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 56      
                                                                                 
                                  STREAM SECTION                                 
 
@@ -2857,7 +2857,7 @@
    MOL/CC              8.1123-05  5.1495-03    MISSING  5.1495-03  4.9471-03
    GM/CC               2.3409-03     1.0549    MISSING     1.0549     1.0135
  AVG MW                  28.8568   204.8575    MISSING   204.8575   204.8575
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 57      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 57      
                                                                                 
                                  STREAM SECTION                                 
 
@@ -2901,7 +2901,7 @@
    MOL/CC              1.2262-04  1.2428-04  5.1525-03  4.6949-03  5.1548-03
    GM/CC               3.5385-03  3.6736-03     1.0565     0.9626     1.0576
  AVG MW                  28.8568    29.5583   205.0375   205.0375   205.1768
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 58      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 58      
                                                                                 
                                  STREAM SECTION                                 
 
@@ -2945,7 +2945,7 @@
    MOL/CC              3.5391-03  4.1424-06  5.1422-03  5.1422-03  1.6924-05
    GM/CC                  0.7261  1.2490-04     1.0555     1.0555  6.6237-04
  AVG MW                 205.1768    30.1521   205.2585   205.2585    39.1383
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 59      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 59      
                                                                                 
                                  STREAM SECTION                                 
 
@@ -2989,7 +2989,7 @@
    MOL/CC              4.0875-05  1.9007-04  8.8607-05  1.2262-04  1.9860-04
    GM/CC               1.5998-03  5.4849-03  3.4679-03  4.7993-03  7.7730-03
  AVG MW                  39.1383    28.8568    39.1383    39.1383    39.1383
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 60      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 60      
                                                                                 
                                  STREAM SECTION                                 
 
@@ -3015,25 +3015,25 @@
  TOTAL FLOW:         
    KMOL/HR                1.1207     1.1207     1.1207     1.1207     0.0   
    KG/HR                 43.8604    43.8604    43.8604    43.8604     0.0   
-   L/MIN                 76.1577    51.8831    19.0266     9.2650     0.0   
+   L/MIN                 76.1577    53.4964    19.0266     9.2650     0.0   
  STATE VARIABLES:    
-   TEMP   C              25.0000    65.3787   167.2644   -15.0000    MISSING
+   TEMP   C              25.0000    75.9057   167.2644   -15.0000    MISSING
    PRES   BAR             6.0795    10.1325    35.4637    35.4637    35.4637
    VFRAC                  1.0000     1.0000     1.0000     1.0000    MISSING
    LFRAC                  0.0        0.0        0.0        0.0       MISSING
    SFRAC                  0.0        0.0        0.0        0.0       MISSING
  ENTHALPY:           
-   CAL/MOL            -6.1006+04 -6.0667+04 -5.9854+04 -6.1650+04    MISSING
-   CAL/GM             -1558.7240 -1550.0733 -1529.2857 -1575.1764    MISSING
-   CAL/SEC            -1.8991+04 -1.8885+04 -1.8632+04 -1.9191+04    MISSING
+   CAL/MOL            -6.1006+04 -6.0577+04 -5.9854+04 -6.1650+04    MISSING
+   CAL/GM             -1558.7240 -1547.7664 -1529.2857 -1575.1764    MISSING
+   CAL/SEC            -1.8991+04 -1.8857+04 -1.8632+04 -1.9191+04    MISSING
  ENTROPY:            
-   CAL/MOL-K             -1.3424    -1.2922    -1.6262    -6.9128    MISSING
-   CAL/GM-K           -3.4298-02 -3.3017-02 -4.1549-02    -0.1766    MISSING
+   CAL/MOL-K             -1.3424    -1.0296    -1.6262    -6.9128    MISSING
+   CAL/GM-K           -3.4298-02 -2.6307-02 -4.1549-02    -0.1766    MISSING
  DENSITY:            
-   MOL/CC              2.4525-04  3.5999-04  9.8166-04  2.0159-03    MISSING
-   GM/CC               9.5986-03  1.4090-02  3.8420-02  7.8900-02    MISSING
+   MOL/CC              2.4525-04  3.4914-04  9.8166-04  2.0159-03    MISSING
+   GM/CC               9.5986-03  1.3665-02  3.8420-02  7.8900-02    MISSING
  AVG MW                  39.1383    39.1383    39.1383    39.1383    MISSING
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 61      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 61      
                                                                                 
                                  STREAM SECTION                                 
 
@@ -3077,7 +3077,7 @@
    MOL/CC                MISSING    MISSING  2.4525-04  2.0159-03  2.8212-03
    GM/CC                 MISSING    MISSING  7.0771-03  7.8900-02     0.1104
  AVG MW                  MISSING    MISSING    28.8568    39.1383    39.1383
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 62      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 62      
                                                                                 
                                  STREAM SECTION                                 
 
@@ -3091,9 +3091,9 @@
  SUBSTREAM: MIXED   
  PHASE:                  MIXED      LIQUID     MIXED      VAPOR      VAPOR  
  COMPONENTS: KMOL/HR         
-   N2                     0.1846  2.9035-02  2.9035-02     0.1556     0.1556
-   O2                     0.2086  4.6073-02  4.6073-02     0.1626     0.1626
-   CO2                    0.7274     0.6838     0.6838  4.3595-02  4.3595-02
+   N2                     0.1846  2.6127-02  2.6127-02     0.1585     0.1585
+   O2                     0.2086  4.0984-02  4.0984-02     0.1676     0.1676
+   CO2                    0.7274     0.6554     0.6554  7.1996-02  7.1996-02
    H2O                    0.0        0.0        0.0        0.0        0.0   
    SORBENT                0.0        0.0        0.0        0.0        0.0   
    R23                    0.0        0.0        0.0        0.0        0.0   
@@ -3101,27 +3101,27 @@
    R134A                  0.0        0.0        0.0        0.0        0.0   
    R290                   0.0        0.0        0.0        0.0        0.0   
  TOTAL FLOW:         
-   KMOL/HR                1.1207     0.7589     0.7589     0.3617     0.3617
-   KG/HR                 43.8604    32.3814    32.3814    11.4790    11.4790
-   L/MIN                  1.9686     0.5026     0.5026     1.4661     2.4575
+   KMOL/HR                1.1207     0.7225     0.7225     0.3981     0.3981
+   KG/HR                 43.8604    30.8871    30.8871    12.9733    12.9733
+   L/MIN                  2.1857     0.4986     0.4986     1.6872     2.7048
  STATE VARIABLES:    
-   TEMP   C             -60.0000   -60.0000   -60.0000   -60.0000    21.0000
+   TEMP   C             -50.0000   -50.0000   -49.9999   -50.0000    21.0000
    PRES   BAR            60.7950    60.7950    60.7950    60.7950    60.0000
-   VFRAC                  0.3228     0.0     5.3165-08     1.0000     1.0000
-   LFRAC                  0.6772     1.0000     1.0000     0.0        0.0   
+   VFRAC                  0.3553     0.0     6.5083-07     1.0000     1.0000
+   LFRAC                  0.6447     1.0000     1.0000     0.0        0.0   
    SFRAC                  0.0        0.0        0.0        0.0        0.0   
  ENTHALPY:           
-   CAL/MOL            -6.4649+04 -8.9624+04 -8.9624+04 -1.2255+04 -1.1355+04
-   CAL/GM             -1651.8134 -2100.4680 -2100.4680  -386.1909  -357.8545
-   CAL/SEC            -2.0125+04 -1.8893+04 -1.8893+04 -1231.4118 -1141.0581
+   CAL/MOL            -6.4233+04 -8.9781+04 -8.9781+04 -1.7872+04 -1.7025+04
+   CAL/GM             -1641.1925 -2100.1482 -2100.1482  -548.4959  -522.4945
+   CAL/SEC            -1.9995+04 -1.8019+04 -1.8019+04 -1976.6050 -1882.9040
  ENTROPY:            
-   CAL/MOL-K            -20.0086   -24.9366   -24.9366    -9.6702    -6.1781
-   CAL/GM-K              -0.5112    -0.5844    -0.5844    -0.3047    -0.1947
+   CAL/MOL-K            -18.1027   -23.0118   -23.0118    -9.1942    -6.0134
+   CAL/GM-K              -0.4625    -0.5383    -0.5383    -0.2822    -0.1845
  DENSITY:            
-   MOL/CC              9.4875-03  2.5167-02  2.5167-02  4.1124-03  2.4533-03
-   GM/CC                  0.3713     1.0738     1.0738     0.1305  7.7849-02
- AVG MW                  39.1383    42.6686    42.6686    31.7321    31.7321
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 63      
+   MOL/CC              8.5451-03  2.4153-02  2.4153-02  3.9330-03  2.4533-03
+   GM/CC                  0.3344     1.0325     1.0325     0.1282  7.9939-02
+ AVG MW                  39.1383    42.7500    42.7500    32.5841    32.5841
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 63      
                                                                                 
                                  STREAM SECTION                                 
 
@@ -3165,7 +3165,7 @@
    MOL/CC              3.3822-04  5.1563-03  5.1420-03  5.1422-03  4.0875-04
    GM/CC               9.7600-03     1.0584     1.0554     1.0555  1.5998-02
  AVG MW                  28.8568   205.2585   205.2585   205.2585    39.1383
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 64      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 64      
                                                                                 
                                  STREAM SECTION                                 
 
@@ -3209,7 +3209,7 @@
    MOL/CC              5.1559-03  4.1431-05    MISSING  4.1428-05  4.1425-05
    GM/CC                  1.0582  1.1953-03    MISSING  1.2245-03  1.2312-03
  AVG MW                 205.2411    28.8514    MISSING    29.5583    29.7223
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 65      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 65      
                                                                                 
                                  STREAM SECTION                                 
 
@@ -3223,9 +3223,9 @@
  SUBSTREAM: MIXED   
  PHASE:                  VAPOR      VAPOR  
  COMPONENTS: KMOL/HR         
-   N2                     2.0397     0.1556
-   O2                     1.8302     0.1626
-   CO2                 7.0882-02  4.3595-02
+   N2                     2.0397     0.1585
+   O2                     1.8302     0.1676
+   CO2                 7.0882-02  7.1996-02
    H2O                    0.0        0.0   
    SORBENT             1.9103-13     0.0   
    R23                    0.0        0.0   
@@ -3233,9 +3233,9 @@
    R134A                  0.0        0.0   
    R290                   0.0        0.0   
  TOTAL FLOW:         
-   KMOL/HR                3.9408     0.3617
-   KG/HR                118.8242    11.4790
-   L/MIN               4621.7005   145.5237
+   KMOL/HR                3.9408     0.3981
+   KG/HR                118.8242    12.9733
+   L/MIN               4621.7005   160.1662
  STATE VARIABLES:    
    TEMP   C             584.3911    21.0000
    PRES   BAR             1.0133     1.0133
@@ -3243,17 +3243,17 @@
    LFRAC                  0.0        0.0   
    SFRAC                  0.0        0.0   
  ENTHALPY:           
-   CAL/MOL             2477.6597 -1.1355+04
-   CAL/GM                82.1720  -357.8545
-   CAL/SEC             2712.2304 -1141.0581
+   CAL/MOL             2477.6597 -1.7025+04
+   CAL/GM                82.1720  -522.4945
+   CAL/SEC             2712.2304 -1882.9040
  ENTROPY:            
-   CAL/MOL-K              9.3239     1.9265
-   CAL/GM-K               0.3092  6.0711-02
+   CAL/MOL-K              9.3239     2.0912
+   CAL/GM-K               0.3092  6.4178-02
  DENSITY:            
    MOL/CC              1.4211-05  4.1431-05
-   GM/CC               4.2850-04  1.3147-03
- AVG MW                  30.1521    31.7321
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 66      
+   GM/CC               4.2850-04  1.3500-03
+ AVG MW                  30.1521    32.5841
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 66      
                                                                                 
                                 UTILITY SECTION                                 
 
@@ -3282,12 +3282,12 @@
   BLOCK ID  MODEL         DUTY              USAGE RATE        COST
                           CAL/SEC           KG/HR             $/HR            
   --------  ------------  ----------------  ----------------  ----------------
-  HX-15     HEATER                 90.3536          136.1853            0.0         
+  HX-15     HEATER                 93.7009          141.2305            0.0         
                           ----------------  ----------------  ----------------
-                  TOTAL:           90.3536          136.1853            0.0         
+                  TOTAL:           93.7009          141.2305            0.0         
                           ================  ================  ================
 
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 67      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 67      
                                                                                 
                                 UTILITY SECTION                                 
 
@@ -3324,12 +3324,12 @@
   HX-8      HEATER               1241.9532          896.7009            0.1345      
   HX-9      HEATER                308.0815          222.4375         3.3366-02      
   HX-10     HEATER                185.1609          133.6878         2.0053-02      
-  HX-11     HEATER                105.3958           76.0967         1.1415-02      
+  HX-11     HEATER                133.5013           96.3891         1.4458-02      
                           ----------------  ----------------  ----------------
-                  TOTAL:         4.7356+06         3.4192+06          512.8735      
+                  TOTAL:         4.7356+06         3.4192+06          512.8766      
                           ================  ================  ================
 
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 68      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 68      
                                                                                 
                                 UTILITY SECTION                                 
 
@@ -3352,11 +3352,11 @@
 
     INDEXED PRICE                     3.4000-02  $/KWHR          
     CO2 EMISSION FACTOR               2.1055-07  KG/CAL          
-    TOTAL CO2 EMISSIONS               4962.6440  KG/HR           
+    TOTAL CO2 EMISSIONS               4962.6438  KG/HR           
 
   THIS UTILITY IS PURCHASED
 
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 69      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 69      
                                                                                 
                                 UTILITY SECTION                                 
 
@@ -3370,7 +3370,7 @@
   P-2       PUMP                 1.7619+04          127.1860            4.3243           23.0263
   P-3       PUMP                   88.5385            0.6391         2.1730-02            0.1157
   P-4       PUMP                    0.0               0.0               0.0         
-  P-PROD    PUMP                   11.3804         8.2151-02         2.7931-03         1.4873-02
+  P-PROD    PUMP                   11.2896         8.1495-02         2.7708-03         1.4754-02
   COMP-1    COMPR                1.7783+06         1.2837+04          436.4442         2323.9883
   COMP-2    COMPR                1.0393+06         7502.2480          255.0764         1358.2370
   COMP-3    COMPR                7.4577+05         5383.4573          183.0375          974.6426
@@ -3382,21 +3382,21 @@
   COMP-10   COMPR                 377.5374            2.7253         9.2660-02            0.4934
   COMP-11   COMPR                 106.7686            0.7707         2.6205-02            0.1395
                           ----------------  ----------------  ----------------  ----------------
-                  TOTAL:         3.7973+06         2.7411+04          931.9828         4962.6440
+                  TOTAL:         3.7973+06         2.7411+04          931.9828         4962.6438
                           ================  ================  ================  ================
 
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 70      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 70      
                                                                                 
                                 UTILITY SECTION                                 
 
- UTILITY USAGE:  R1150     (REFRIGERANT) 
+ UTILITY USAGE:  R1150A    (REFRIGERANT) 
  ---------------------------------------
 
- R1150 -95C  
+ R1150 -50C  
   INPUT DATA:
 
-    INLET TEMPERATURE                  -95.0000  C               
-    OUTLET TEMPERATURE                 -95.0000  C               
+    INLET TEMPERATURE                  -55.0000  C               
+    OUTLET TEMPERATURE                 -55.0000  C               
     INLET VAPOR FRACTION                 0.0   
     OUTLET VAPOR FRACTION                1.0000
     PRICE                             2.8680-07  $/CAL           
@@ -3404,13 +3404,48 @@
 
   RESULT:
 
-    COOLING VALUE                      111.6356  CAL/GM          
+    COOLING VALUE                       93.9067  CAL/GM          
+    INDEXED PRICE                     2.8680-07  $/CAL           
+
+  THIS UTILITY IS PURCHASED
+
+  USAGE:
+
+  BLOCK ID  MODEL         DUTY              USAGE RATE        COST
+                          CAL/SEC           KG/HR             $/HR            
+  --------  ------------  ----------------  ----------------  ----------------
+  HX-13     HEATER                  0.0               0.0               0.0         
+  HX-14     HEATER                905.7330           34.7221            0.9351      
+                          ----------------  ----------------  ----------------
+                  TOTAL:          905.7330           34.7221            0.9351      
+                          ================  ================  ================
+
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 71      
+                                                                                
+                                UTILITY SECTION                                 
+
+ UTILITY USAGE:  R1150B    (REFRIGERANT) 
+ ---------------------------------------
+
+ R1150 -40C  
+  INPUT DATA:
+
+    INLET TEMPERATURE                  -45.0000  C               
+    OUTLET TEMPERATURE                 -45.0000  C               
+    INLET VAPOR FRACTION                 0.0   
+    OUTLET VAPOR FRACTION                1.0000
+    PRICE                             2.8680-07  $/CAL           
+    INDEX TYPE                             FUEL
+
+  RESULT:
+
+    COOLING VALUE                       88.1963  CAL/GM          
     INDEXED PRICE                       MISSING  $/KG            
 
   THIS UTILITY IS PURCHASED
 
   THIS UTILITY IS NOT USED BY ANY COST OR UOS BLOCKS
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 71      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 72      
                                                                                 
                                 UTILITY SECTION                                 
 
@@ -3444,42 +3479,7 @@
                   TOTAL:          559.1078           39.3990            0.1298      
                           ================  ================  ================
 
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 72      
-                                                                                
-                                UTILITY SECTION                                 
-
- UTILITY USAGE:  R23       (REFRIGERANT) 
- ---------------------------------------
-
- R23 -60C
-  INPUT DATA:
-
-    INLET TEMPERATURE                  -65.0000  C               
-    OUTLET TEMPERATURE                 -65.0000  C               
-    INLET VAPOR FRACTION                 0.0   
-    OUTLET VAPOR FRACTION                1.0000
-    PRICE                             1.5952-07  $/CAL           
-    INDEX TYPE                             FUEL
-
-  RESULT:
-
-    COOLING VALUE                       53.6476  CAL/GM          
-    INDEXED PRICE                     1.5952-07  $/CAL           
-
-  THIS UTILITY IS PURCHASED
-
-  USAGE:
-
-  BLOCK ID  MODEL         DUTY              USAGE RATE        COST
-                          CAL/SEC           KG/HR             $/HR            
-  --------  ------------  ----------------  ----------------  ----------------
-  HX-13     HEATER                  0.0               0.0               0.0         
-  HX-14     HEATER               1035.1318           69.4620            0.5944      
-                          ----------------  ----------------  ----------------
-                  TOTAL:         1035.1318           69.4620            0.5944      
-                          ================  ================  ================
-
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 73      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 73      
                                                                                 
                                 UTILITY SECTION                                 
 
@@ -3504,7 +3504,7 @@
   THIS UTILITY IS PURCHASED
 
   THIS UTILITY IS NOT USED BY ANY COST OR UOS BLOCKS
- ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   11/17/2026  PAGE 74      
+ ASPEN PLUS   PLAT: WIN-X64   VER: 41.0                   12/02/2026  PAGE 74      
                                                                                 
                              PROBLEM STATUS SECTION                             
 
