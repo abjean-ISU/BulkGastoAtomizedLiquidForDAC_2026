@@ -1,4 +1,4 @@
-his repository contains the data and code relevant to the manuscript "Techno-economic and life cycle assessment of a bulk gas-to-atomized liquid approach for physisorptive direct air capture: performance characterization and research pathways," submitted to Energy Advances.
+This repository contains the data and code relevant to the manuscript "Techno-economic and life cycle assessment of a bulk gas-to-atomized liquid approach for physisorptive direct air capture: performance characterization and research pathways," submitted to Energy Advances.
 
 ## Folder structure
 
