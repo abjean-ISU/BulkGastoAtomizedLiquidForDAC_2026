@@ -108,8 +108,17 @@ for ax, sheet in zip(axes, sheets):
                         colors='black',
                         linewidths=1.0,
                         alpha=0.85, zorder=2)
+        # Place labels at the same IL cost in every panel (right side, clear of legend)
+        label_pos = []
+        for l in levels:
+            for x0 in [40, 30, 20, 10, 5]:
+                col = Zg[:, np.argmin(np.abs(X_fine - x0))]
+                if col.min() <= l <= col.max():
+                    y0 = np.interp(np.log(l), np.log(col), np.log(Y_fine))
+                    label_pos.append((x0, np.exp(y0) * 100))
+                    break
         ax.clabel(cs, fmt='$%.0f', fontsize=10,
-                  inline=True, inline_spacing=4)
+                  inline=True, inline_spacing=4, manual=label_pos)
 
     # Baseline marker
     ax.plot(BASELINE_IL_COST, BASELINE_LOSS_RATE * 100,
@@ -145,7 +154,7 @@ for ax, sheet in zip(axes, sheets):
 fig.subplots_adjust(right=0.88)
 cbar = fig.colorbar(pcm, ax=axes.tolist(), pad=0.02, fraction=0.015,
                     location='right')
-cbar.set_label('LCCC ($/kg CO₂ captured)', fontsize=13)
+cbar.set_label('LCCC (k$/t CO₂ captured)', fontsize=13)
 cbar.ax.tick_params(labelsize=12)
 cbar.ax.yaxis.set_major_formatter(
     plt.FuncFormatter(lambda x, _: f'${x:,.0f}'))

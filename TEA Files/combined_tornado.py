@@ -53,6 +53,10 @@ def fmt_val(v):
     except ValueError:
         return s
 
+def fmt_pct(d):
+    """Percent label; two decimals for changes under 0.1% so they don't show as +0.0%."""
+    return f'{d:+.1f}%' if abs(d) >= 0.1 else f'{d:+.2f}%'
+
 def fmt_baseline_bold(s):
     """Return baseline value formatted bold for matplotlib tick labels.
     Moves % outside of math mode to avoid mathtext parse errors."""
@@ -105,12 +109,14 @@ for i in range(n_vars):
             ha  = 'left' if d_low > 0 else 'right'
             off = max(abs(d_low) * 0.05, 1.0) * (1 if d_low > 0 else -1)
             xlab = d_low + off
-            # both ends on the same side: put the shorter bar's label on the other side of zero
-            if d_low * d_high > 0 and abs(d_low) < abs(d_high):
-                ha   = 'right' if d_low > 0 else 'left'
-                xlab = -1.0 if d_low > 0 else 1.0
-            ax.text(xlab, y, f'{d_low:+.1f}%',
-                    va='center', ha=ha, fontsize=11, color='black')
+            # both ends on the same side: one label "low / high" at the end of the longer bar
+            same_side = d_low * d_high > 0
+            if not same_side:
+                ax.text(xlab, y, fmt_pct(d_low),
+                        va='center', ha=ha, fontsize=11, color='black')
+            elif abs(d_low) >= abs(d_high):
+                ax.text(xlab, y, f'{fmt_pct(d_low)} / {fmt_pct(d_high)}',
+                        va='center', ha=ha, fontsize=11, color='black')
 
         # High perturbation — hatched
         if d_high != 0:
@@ -120,11 +126,13 @@ for i in range(n_vars):
             ha  = 'left' if d_high > 0 else 'right'
             off = max(abs(d_high) * 0.05, 1.0) * (1 if d_high > 0 else -1)
             xlab = d_high + off
-            if d_low * d_high > 0 and abs(d_high) < abs(d_low):
-                ha   = 'right' if d_high > 0 else 'left'
-                xlab = -1.0 if d_high > 0 else 1.0
-            ax.text(xlab, y, f'{d_high:+.1f}%',
-                    va='center', ha=ha, fontsize=11, color='black')
+            same_side = d_low * d_high > 0
+            if not same_side:
+                ax.text(xlab, y, fmt_pct(d_high),
+                        va='center', ha=ha, fontsize=11, color='black')
+            elif abs(d_high) > abs(d_low):
+                ax.text(xlab, y, f'{fmt_pct(d_low)} / {fmt_pct(d_high)}',
+                        va='center', ha=ha, fontsize=11, color='black')
 
 ax.axvline(0, color=BASELINE_COLOR, linewidth=1.5,
            linestyle='--', alpha=0.8, zorder=4)
@@ -145,7 +153,7 @@ ax.set_yticklabels(yticklabels)
 
 ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda x, _: f'{x:+.0f}%' if x != 0 else '0%'))
 
-ax.set_xlabel('% Change in LCCC ($/kg CO₂) from baseline', fontsize=13)
+ax.set_xlabel('% Change in LCCC (k$/t CO₂) from baseline', fontsize=13)
 ax.xaxis.grid(True, color='#CCCCCC', linestyle='--',
               linewidth=0.5, alpha=0.7, zorder=0)
 ax.set_axisbelow(True)
@@ -155,8 +163,8 @@ ax.spines['top'].set_visible(False)
 ax.spines['right'].set_visible(False)
 
 # Legend
-il_patch  = mpatches.Patch(color=IL_COLOR,    alpha=0.85, label=f'IL ([bmim][DCA]) — baseline ${il_base:.0f}/kg CO₂')
-wat_patch = mpatches.Patch(color=WATER_COLOR, alpha=0.85, label=f'Water — baseline ${wat_base:.0f}/kg CO₂')
+il_patch  = mpatches.Patch(color=IL_COLOR,    alpha=0.85, label=f'IL ([bmim][DCA]) — baseline ${il_base:.0f}k/t CO₂')
+wat_patch = mpatches.Patch(color=WATER_COLOR, alpha=0.85, label=f'Water — baseline ${wat_base:.0f}k/t CO₂')
 low_patch  = mpatches.Patch(facecolor='grey', hatch='',   edgecolor='#444444',
                             alpha=0.7, label='Solid — Low perturbation')
 high_patch = mpatches.Patch(facecolor='grey', hatch='//', edgecolor='#444444',

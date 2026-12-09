@@ -30,8 +30,8 @@ XLSX_PATH  = r'C:\Users\anbarron\Box\Research\Projects\DAC\Modeling\TEA\LCCCBrea
 OUTPUT_DIR = r'C:\Users\anbarron\Box\Research\Projects\DAC\Modeling\TEA'
 DPI        = 200
 
-BREAK_LOW  = 225    # top of lower panel ($/kg CO2); must exceed water total (202)
-BREAK_HIGH = 3800   # bottom of upper panel ($/kg CO2)
+BREAK_LOW  = 250    # top of lower panel (k$/t CO2); must exceed water total (235)
+BREAK_HIGH = 3800   # bottom of upper panel (k$/t CO2)
 
 # ============================================================
 # COLORS
@@ -138,11 +138,11 @@ ax_top.set_ylim(BREAK_HIGH, il_bottom * 1.10)
 
 # ---- Total annotations ------------------------------------
 ax_top.text(x[1], il_bottom * 1.02,
-            f'${il_bottom:.0f}/kg CO₂',
+            f'${il_bottom:.0f}k/t CO₂',
             ha='center', va='bottom', fontsize=12,
             fontweight='bold', color='black')
 ax_bot.text(x[0], water_bottom + BREAK_LOW * 0.02,
-            f'${water_bottom:.0f}/kg CO₂',
+            f'${water_bottom:.0f}k/t CO₂',
             ha='center', va='bottom', fontsize=12,
             fontweight='bold', color='black')
 
@@ -177,7 +177,7 @@ ax_bot.set_xticks(x)
 ax_bot.set_xticklabels(['Water Sorbent', 'IL Sorbent\n([bmim][DCA])'],
                         fontsize=13)
 plt.setp(ax_top.get_xticklabels(), visible=False)
-fig.text(0.02, 0.5, 'LCCC ($/kg CO₂ captured)',
+fig.text(0.02, 0.5, 'LCCC (k$/t CO₂ captured)',
          va='center', rotation='vertical', fontsize=13)
 
 # ---- 100% contribution bar chart (right panel) ------------
@@ -289,7 +289,7 @@ ax_log.set_yscale('log')
 ax_log.set_ylim(bottom=min(v for v in np.concatenate([water_vals, il_vals]) if v > 0) * 0.5)
 ax_log.set_xticks(x)
 ax_log.set_xticklabels(['Water Sorbent', 'IL Sorbent\n([bmim][DCA])'], fontsize=13)
-ax_log.set_ylabel('LCCC ($/kg CO\u2082 captured)', fontsize=13)
+ax_log.set_ylabel('LCCC (k$/t CO\u2082 captured)', fontsize=13)
 ax_log.yaxis.grid(True, color='#CCCCCC', linestyle='--',
                   linewidth=0.5, alpha=0.7, zorder=0)
 ax_log.set_axisbelow(True)
@@ -298,11 +298,11 @@ ax_log.spines['right'].set_visible(False)
 
 # Total annotations
 ax_log.text(x[0], water_bottom2 * 1.15,
-            f'${water_bottom2:.0f}/kg CO\u2082',
+            f'${water_bottom2:.0f}k/t CO\u2082',
             ha='center', va='bottom', fontsize=12,
             fontweight='bold', color='black')
 ax_log.text(x[1], il_bottom2 * 1.15,
-            f'${il_bottom2:.0f}/kg CO\u2082',
+            f'${il_bottom2:.0f}k/t CO\u2082',
             ha='center', va='bottom', fontsize=12,
             fontweight='bold', color='black')
 

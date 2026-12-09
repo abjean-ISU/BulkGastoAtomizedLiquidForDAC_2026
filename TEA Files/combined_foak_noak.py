@@ -128,7 +128,7 @@ for si, scen in enumerate(scenarios):
 # Axis
 ax.set_yscale('log')
 ax.set_ylim(1, FOAK_IL_TOTAL*5)
-ax.set_ylabel('LCCC ($/kg CO₂ captured)', fontsize=13)
+ax.set_ylabel('LCCC (k$/t CO₂ captured)', fontsize=13)
 ax.yaxis.grid(True, which='both', color='#CCCCCC', linestyle='--',
               linewidth=0.5, alpha=0.7, zorder=0)
 ax.set_axisbelow(True)
@@ -164,7 +164,7 @@ for si, scen in enumerate(scenarios):
     gs = group_starts[si]
     ax.text(gs, -0.03, 'W', ha='center', va='top', fontsize=9, color='black', transform=trans)
     for ii, ilc in enumerate(il_costs):
-        ax.text(gs+(ii+1)*bar_w, -0.03, f'IL\n${ilc}/kg',
+        ax.text(gs+(ii+1)*bar_w, -0.03, f'IL\n${ilc:g}/kg',
                 ha='center', va='top', fontsize=9, color='black', transform=trans)
 
 ax.set_xlim(x_foak_wat - bar_w*0.8,

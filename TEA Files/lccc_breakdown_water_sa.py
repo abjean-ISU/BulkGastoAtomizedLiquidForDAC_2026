@@ -4,7 +4,7 @@ lccc_breakdown_water_sa.py
 LCCC breakdown for 3 water sorbent sensitivity cases:
   Water Baseline | Low Liquid Holdup | High Liquid Holdup
 
-Left panel : absolute LCCC ($/kg CO2), continuous y-axis
+Left panel : absolute LCCC (k$/t CO2), continuous y-axis
 Right panel: 100% contribution breakdown
 
 Colors are from the Okabe-Ito palette (colorblind-safe), blue/green family.
@@ -124,7 +124,7 @@ ax_left.set_xlim(-0.45, 2.45)
 for j, case in enumerate(cases):
     tot = totals[case]
     ax_left.text(x[j], tot + max_total * 0.01,
-                 f'${tot:.0f}/kg CO\u2082',
+                 f'${tot:.0f}k/t CO\u2082',
                  ha='center', va='bottom', fontsize=11,
                  fontweight='bold', color='black')
 
@@ -132,7 +132,7 @@ ax_left.set_xticks(x)
 ax_left.set_xticklabels(
     ['Baseline\n(0.4% Liquid Holdup)', '0.04% Liquid\nHoldup', '8% Liquid\nHoldup'],
     fontsize=12)
-ax_left.set_ylabel('LCCC ($/kg CO\u2082 captured)', fontsize=13)
+ax_left.set_ylabel('LCCC (k$/t CO\u2082 captured)', fontsize=13)
 ax_left.yaxis.grid(True, color='#CCCCCC', linestyle='--',
                    linewidth=0.5, alpha=0.7, zorder=0)
 ax_left.set_axisbelow(True)
